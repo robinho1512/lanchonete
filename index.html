@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<!-- Define o tipo de documento como HTML5 -->
+<html lang="pt-BR">
+<!-- Define o idioma principal da página como português do Brasil -->
+
+<head>
+  <meta charset="UTF-8">
+  <!-- Define a codificação de caracteres como UTF-8 para suportar acentuação -->
+
+  <title>Lanchonete Escolar</title>
+  <!-- Define o título da aba do navegador -->
+
+  <style>
+    /* Importa a fonte Montserrat do Google Fonts com pesos 400 e 600 */
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap');
+
+    body {
+      margin: 0;
+      /* Remove margens padrão do navegador */
+      font-family: 'Montserrat', sans-serif;
+      /* Define a fonte principal da página */
+      background-color: #fff3e0;
+      /* Define a cor de fundo da página */
+      color: #4e342e;
+      /* Define a cor padrão do texto */
+    }
+
+    header {
+      background-color: #ff7043;
+      /* Cor de fundo do cabeçalho */
+      padding: 30px 20px;
+      /* Espaçamento interno do cabeçalho */
+      text-align: center;
+      /* Centraliza o conteúdo do cabeçalho */
+      color: white;
+      /* Cor do texto no cabeçalho */
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      /* Adiciona sombra ao cabeçalho */
+    }
+
+    header h1 {
+      margin: 0;
+      /* Remove margem do título */
+      font-size: 2.8em;
+      /* Define o tamanho da fonte do título */
+    }
+
+    section {
+      padding: 40px 20px;
+      /* Espaçamento interno das seções */
+    }
+
+    section h2 {
+      font-size: 2em;
+      /* Tamanho da fonte dos subtítulos */
+      color: #d84315;
+      /* Cor do texto dos subtítulos */
+      margin-bottom: 20px;
+      /* Espaço abaixo do subtítulo */
+      border-bottom: 2px solid #ffccbc;
+      /* Linha decorativa abaixo do subtítulo */
+      padding-bottom: 5px;
+      /* Espaço entre o texto e a linha decorativa */
+    }
+
+    .container {
+      display: grid;
+      /* Usa layout em grade */
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      /* Cria colunas responsivas com largura mínima de 220px */
+      gap: 20px;
+      /* Espaço entre os cards */
+    }
+
+    .card {
+      background-color: #ffffff;
+      /* Fundo branco para os cards */
+      border-radius: 12px;
+      /* Cantos arredondados */
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+      /* Sombra leve nos cards */
+      overflow: hidden;
+      /* Esconde conteúdo que ultrapasse os limites do card */
+      transition: transform 0.3s ease;
+      /* Animação suave ao interagir com o card */
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      /* Move o card para cima ao passar o mouse */
+    }
+
+    .card img {
+      width: 100%;
+      /* Imagem ocupa toda a largura do card */
+      height: 160px;
+      /* Altura fixa da imagem */
+      object-fit: cover;
+      /* Garante que a imagem cubra o espaço sem distorcer */
+    }
+
+    .card-content {
+      padding: 15px;
+      /* Espaçamento interno do conteúdo do card */
+    }
+
+    .card-content h3 {
+      margin: 0;
+      /* Remove margem do título do card */
+      font-size: 1.2em;
+      /* Tamanho da fonte do título */
+      color: #d84315;
+      /* Cor do título */
+    }
+
+    .card-content p {
+      margin: 5px 0 0;
+      /* Margem acima do parágrafo */
+      font-size: 0.95em;
+      /* Tamanho da fonte do parágrafo */
+      color: #6d4c41;
+      /* Cor do texto do parágrafo */
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Início do corpo da página -->
+
+  <header>
+    <!-- Cabeçalho da página -->
+    <h1>🍽️ Lanchonete Escolar</h1>
+    <!-- Título principal -->
+    <p>Escolha sua delícia favorita!</p>
+    <!-- Subtítulo ou descrição -->
+  </header>
+
+  <!-- Seção de Doces e Sobremesas -->
+  <section>
+    <h2>🍭 Doces e Sobremesas</h2>
+    <!-- Subtítulo da seção -->
+
+    <div class="container">
+      <!-- Container dos cards -->
+
+      <!-- Card 1 -->
+      <div class="card">
+        <img src="bolo.png" alt="Pedaço de bolo">
+        <div class="card-content">
+          <h3>Pedaço de bolo</h3>
+          <p>Doce</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card">
+        <img src="morango.png" alt="Morango do amor">
+        <div class="card-content">
+          <h3>Morango do amor</h3>
+          <p>Doce</p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card">
+        <img src="chupchup.png" alt="Chup-chup">
+        <div class="card-content">
+          <h3>Chup-chup</h3>
+          <p>Doce</p>
+        </div>
+      </div>
+
+      <!-- Card 4 (com erro de sintaxe no alt) -->
+      <div class="card">
+        <img src="bolo.png"Bolinho">
+        <!-- Erro: falta o atributo alt corretamente -->
+        <div class="card-content">
+          <h3>Bolinho</h3>
+          <p>Doce</p>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="card">
+        <img src="cocke.png" alt="Cookie">
+        <div class="card-content">
+          <h3>Cookie</h3>
+          <p>Doce</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção de Salgados e Lanches -->
+  <section>
+    <h2>🌭 Salgados e Lanches</h2>
+
+    <div class="container">
+      <!-- Card 1 -->
+      <div class="card">
+        <img src="imagens/salgado-presunto-queijo.jpg" alt="Salgado de presunto e queijo">
+        <div class="card-content">
+          <h3>presunto e queijo</h3>
+          <p>Salgado</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card">
+        <img src="salgado-presunto-queijo-salsicha.jpg" alt="Presunto, queijo e salsicha">
+        <div class="card-content">
+          <h3>Presunto, queijo e salsicha</h3>
+          <p>Salgado</p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card">
+        <img src="dogao.jpg" alt="Dogão">
+        <div class="card-content">
+          <h3>Dogão</h3>
+          <p>Salgado</p>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="card">
+        <img src="imagens/dogao-fechado.jpg" alt="Dogão fechado">
+        <div class="card-content">
+          <h3>Dogão fechado</h3>
+          <p>Salgado</p>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="card">
+        <img src="barca.jpg" alt="Barca">
+        <div class="card-content">
+          <h3>Barca</h3>
+          <p>Salgado</p>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="card">
+        <img src="salgado-pizza.jpg" alt="Salgado de pizza">
+        <div class="card-content">
+          <h3>Salgado de pizza</h3>
+          <p>Salgado</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção de Bebidas -->
+  <h2>🥤 Bebidas</h2>
+  <!-- Subtítulo da seção (fora da tag section por engano) -->
+
+  <div class="container">
+    <!-- Card 1 -->
+    <div class="card">
+      <img src="agua-saborizada.jpg" alt="Água saborizada">
+      <div class="card-content">
+        <h3>Água saborizada</h3>
+        <p>Bebida</p>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+      <img src="
